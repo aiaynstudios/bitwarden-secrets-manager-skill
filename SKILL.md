@@ -2,7 +2,7 @@
 name: bitwarden-secrets-manager
 description: "Use when managing Hermes secrets through Bitwarden."
 version: "0.1"
-author: Martin (martyllmaccs-hash), Hermes Agent
+author: Martin (aiaynstudios), Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
 metadata:
